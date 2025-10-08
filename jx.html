@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="new">hello</h1>
+    <button id="one">one 1</button>
+    <button id="two">two2</button>
+    <button id="three">three3</button>
+<script>
+    const letters = document.getElementById("new");
+    letters.textContent = "bye"
+    const hr = document.getElementById("new")
+    document.getElementById("one").addEventListener("click",function(){
+        hr.textContent = "I";
+    })
+    document.getElementById("two").addEventListener("click",function(){
+        hr.textContent = "II";
+    })
+    document.getElementById("three").addEventListener("click",function(){
+        hr.textContent = "III";
+    })
+</script>
+</body>
+</html>
